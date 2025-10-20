@@ -11,7 +11,9 @@ int main()
     std::cout << "Enter surname: ";
     std::cin >> Surname;
 
-    std::cout << "Welcome, " << Name << " " << Surname << "!" << std::endl;
+    std::string ReturnInfo = Name + " " + Surname;
+
+    std::cout << "Welcome, " << ReturnInfo << "!" << std::endl;
 
     return 0;
 }
